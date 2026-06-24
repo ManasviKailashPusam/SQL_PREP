@@ -1,0 +1,181 @@
+# SQL Basics
+
+## What is SQL?
+
+SQL (Structured Query Language) is a language used to communicate with relational databases. It is used to store, retrieve, update, and delete data.
+
+---
+
+## Common SQL Commands
+
+### 1. SELECT
+
+Used to retrieve data from a table.
+
+```sql
+SELECT * FROM Employee;
+```
+
+Retrieve specific columns:
+
+```sql
+SELECT id, name FROM Employee;
+```
+
+---
+
+### 2. WHERE
+
+Used to filter records.
+
+```sql
+SELECT * 
+FROM Employee
+WHERE salary > 50000;
+```
+
+---
+
+### 3. ORDER BY
+
+Used to sort records.
+
+Ascending:
+
+```sql
+SELECT *
+FROM Employee
+ORDER BY salary ASC;
+```
+
+Descending:
+
+```sql
+SELECT *
+FROM Employee
+ORDER BY salary DESC;
+```
+
+---
+
+### 4. DISTINCT
+
+Removes duplicate values.
+
+```sql
+SELECT DISTINCT department
+FROM Employee;
+```
+
+---
+
+### 5. LIMIT
+
+Returns a specific number of rows.
+
+```sql
+SELECT *
+FROM Employee
+LIMIT 5;
+```
+
+---
+
+### 6. COUNT
+
+Counts rows.
+
+```sql
+SELECT COUNT(*)
+FROM Employee;
+```
+
+---
+
+### 7. SUM
+
+Calculates total.
+
+```sql
+SELECT SUM(salary)
+FROM Employee;
+```
+
+---
+
+### 8. AVG
+
+Calculates average.
+
+```sql
+SELECT AVG(salary)
+FROM Employee;
+```
+
+---
+
+### 9. MIN
+
+Finds minimum value.
+
+```sql
+SELECT MIN(salary)
+FROM Employee;
+```
+
+---
+
+### 10. MAX
+
+Finds maximum value.
+
+```sql
+SELECT MAX(salary)
+FROM Employee;
+```
+
+---
+
+## Sample Table
+
+Employee
+
+| id | name  | salary | department |
+|----|--------|---------|------------|
+| 1  | Ram    | 50000   | IT |
+| 2  | Shyam  | 60000   | HR |
+| 3  | Mohan  | 70000   | IT |
+| 4  | Ravi   | 80000   | Finance |
+
+---
+
+## SQL Execution Order
+
+```text
+FROM
+WHERE
+GROUP BY
+HAVING
+SELECT
+ORDER BY
+LIMIT
+```
+
+---
+
+## Key Points
+
+- SQL is a language, not a database.
+- SQL is used with RDBMS like MySQL, PostgreSQL, Oracle, and SQL Server.
+- SQL commands are generally case-insensitive.
+- Every SQL statement ends with a semicolon (;).
+
+---
+
+## Interview Questions
+
+1. What is SQL?
+2. What is the difference between SQL and MySQL?
+3. What is DISTINCT?
+4. What is the difference between WHERE and HAVING?
+5. What is the SQL execution order?
